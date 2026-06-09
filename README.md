@@ -8,7 +8,7 @@ The application provides a modern glassmorphism interface, smooth animations, ke
 ## 🚀 Live Demo
 
 🔗 **GitHub Pages Deployment:**  
-https://yourusername.github.io/CodeAlpha_Calculator/
+https://Usershruthi23.github.io/CodeAlpha_Calculator/
 
 
 
@@ -85,7 +85,7 @@ CodeAlpha_Calculator/
 ### Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/CodeAlpha_Calculator.git
+git clone https://github.com/Usershruthi23/CodeAlpha_Calculator.git
 ```
 
 ### Navigate to Project Folder
@@ -152,7 +152,7 @@ git push -u origin main
 GitHub will generate a URL like:
 
 ```text
-https://yourusername.github.io/CodeAlpha_Calculator/
+https://Usershruthi23.github.io/CodeAlpha_Calculator/
 ```
 
 
