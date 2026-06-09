@@ -1,6 +1,6 @@
 # 🧮 Smart Calculator
 
-An advanced, colorful, and responsive calculator built using **HTML, CSS, and JavaScript** as part of the **CodeAlpha Frontend Development Internship**.
+A colorful, and responsive calculator built using **HTML, CSS, and JavaScript** as part of the **CodeAlpha Frontend Development Internship**.
 
 The application provides a modern glassmorphism interface, smooth animations, keyboard support, calculation history, theme switching, and advanced mathematical operations for an enhanced user experience.
 
@@ -145,7 +145,7 @@ git push -u origin main
    - Folder → /root
 5. Click **Save**.
 
----
+
 
 ### Step 3: Access Live Website
 
