@@ -127,7 +127,7 @@ git commit -m "Initial Commit"
 
 git branch -M main
 
-git remote add origin https://github.com/yourusername/CodeAlpha_Calculator.git
+git remote add origin https://github.com/Usershruthi23/CodeAlpha_Calculator.git
 
 git push -u origin main
 ```
